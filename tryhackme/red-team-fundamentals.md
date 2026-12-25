@@ -1,4 +1,4 @@
-# 🛡️ TryHackMe: Red Team Fundamentals
+# TryHackMe: Red Team Fundamentals
 
 **Date:** December 25, 2026  
 **Room:** [Red Team Fundamentals](https://tryhackme.com/room/redteamfundamentals)  
