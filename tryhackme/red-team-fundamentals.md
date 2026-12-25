@@ -40,10 +40,6 @@
 6. **Command & Control (C2):** Establishing remote control channels (e.g., `Cobalt Strike`, `Empire`).
 7. **Actions on Objectives:** Credential dumping, lateral movement, data exfiltration, or compromising **crown jewels**.
 
----
-
-## 5. Verification Screenshot
-![TryHackMe Red Team Fundamentals 100% Completion](../assets/thm-red-team-fundamentals.png)
 
 ---
 
