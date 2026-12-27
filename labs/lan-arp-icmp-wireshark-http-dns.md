@@ -21,8 +21,8 @@
    - **HTTP Exchange (Frames 2096 & 2100):** Client transmitted `HEAD / HTTP/1.1` over IPv6 and received `HTTP/1.1 200 OK` in plaintext[cite: 19].
 
 ## Screenshots
-- `assets/pt-lan-ping-arp.md` *(sanitized Packet Tracer topology, ping, and ARP table output)*[cite: 16, 17, 18]
-- `assets/wireshark-dns-http.md` *(sanitized Wireshark `dns || http` capture)*[cite: 19]
+- `assets/pt-lan-ping-arp.md` 
+- `assets/wireshark-dns-http.md` 
 
 ## Business Impact & Remediation
 - **Business Impact:** Unencrypted protocols such as plaintext **HTTP** and standard **DNS** expose request paths, headers, and browsing metadata to passive network sniffing on shared local networks, while unauthenticated **ARP** allows attackers on the same Layer 2 broadcast domain to perform ARP spoofing / Man-in-the-Middle (MitM) interception[cite: 18, 19].
