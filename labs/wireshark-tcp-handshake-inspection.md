@@ -1,4 +1,4 @@
-# 🧪 Lab: TCP 3-Way Handshake, Session Lifecycle & Retransmission Analysis
+# Lab: TCP 3-Way Handshake, Session Lifecycle & Retransmission Analysis
 
 **Date:** December 24, 2026  
 **Phase:** Phase 1 — IT Foundations  
@@ -34,7 +34,7 @@ Capture live TCP connections on `Ethernet 2` to inspect the **3-Way Handshake** 
 
 ---
 
-## 🛡️ Business Impact & Remediation
+##  Business Impact & Remediation
 * **Business Impact:** Attackers exploit the TCP 3-way handshake via **SYN Flood** denial-of-service attacks—sending high volumes of spoofed `SYN` packets without completing the final `ACK`—which exhausts server half-open connection queues and causes legitimate user outages. Unmonitored TCP retransmissions also signal network congestion, packet loss, or silent firewall drops.
 * **Remediation:**
   1. **Enable TCP SYN Cookies:** Configure perimeter firewalls and Linux/Windows servers to use SYN cookies so half-open connections do not consume memory state tables under high connection load.
