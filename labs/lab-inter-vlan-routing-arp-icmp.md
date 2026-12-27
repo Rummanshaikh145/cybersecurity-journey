@@ -1,4 +1,4 @@
-# Lab 02: Cross-Subnet Routing & ARP/ICMP Inspection
+# Cross-Subnet Routing & ARP/ICMP Inspection
 
 **Date:** December 27, 2026  
 **Tools:** Cisco Packet Tracer 9.0, Wireshark  
