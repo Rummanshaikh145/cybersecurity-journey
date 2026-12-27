@@ -3,6 +3,8 @@
 **Date:** December 27, 2026  
 **Phase:** Phase 1 — IT Foundations / Networking  
 **Tools:** Cisco Packet Tracer 9.0 (`2911` Router, `2960-24TT` Switches)  
+## Lab Evidence
+![Cross-Subnet Routing & ARP Cache Verification](../assets/packet-tracer-cross-subnet-routing.png)
 
 ---
 
