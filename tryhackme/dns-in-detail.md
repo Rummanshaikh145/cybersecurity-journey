@@ -1,7 +1,6 @@
 # TryHackMe: DNS in Detail
 
 - **Room:** DNS in Detail
-- **Path / Phase:** Phase 1 — IT Foundations
 - **Date Completed:** 2026-12-28
 - **Core Concepts:** Domain Hierarchy, DNS Record Types, Resolution Workflow, Caching & TTL
 
