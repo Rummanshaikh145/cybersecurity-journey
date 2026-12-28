@@ -42,3 +42,18 @@ When querying `www.example.com`, resolution typically follows this sequence:
 6. **Caching (TTL):** The recursive resolver caches the answer for the duration of the record's **Time To Live (TTL)** (in seconds) and returns the IP to the client.
 
 ---
+
+
+## 4. Verification Commands (`nslookup` & `dig`)
+
+```bash
+# Query default A record
+nslookup tryhackme.com
+
+# Query specific record types (MX, TXT, NS)
+dig tryhackme.com MX +short
+dig tryhackme.com TXT +short
+
+# Query a specific DNS resolver directly (e.g., Cloudflare 1.1.1.1)
+dig @1.1.1.1 tryhackme.com A
+
