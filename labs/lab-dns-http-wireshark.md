@@ -16,3 +16,8 @@
 ```bash
 nslookup example.com
 curl -I [http://example.com](http://example.com)
+
+### Evidence Screenshot
+![Wireshark DNS and HTTP Capture](../assets/lab03-wireshark-dns-http.png)
+
+
