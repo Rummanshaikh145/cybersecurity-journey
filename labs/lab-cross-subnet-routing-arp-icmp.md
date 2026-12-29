@@ -1,4 +1,4 @@
-# Lab 02: Cross-Subnet Routing & ARP Broadcast Boundaries
+# Lab : Cross-Subnet Routing & ARP Broadcast Boundaries
 
 **Date:** December 27, 2026  
 **Phase:** Phase 1 — IT Foundations / Networking  
