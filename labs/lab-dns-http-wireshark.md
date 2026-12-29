@@ -1,4 +1,4 @@
-# Lab: Live DNS & HTTP Packet Analysis + Linux File Permissions
+# Lab 03: Live DNS & HTTP Packet Analysis + Linux File Permissions
 
 - **Date:** 2026-12-29
 - **Phase:** Phase 1 — IT Foundations (Networking & Linux Administration)
