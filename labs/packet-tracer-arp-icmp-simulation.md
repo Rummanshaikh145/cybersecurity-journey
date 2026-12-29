@@ -1,4 +1,4 @@
-# 🧪 Lab: Layer 2/3 Switching, ARP Resolution & ICMP Simulation
+# Lab: Layer 2/3 Switching, ARP Resolution & ICMP Simulation
 
 **Date:** December 24, 2026  
 **Phase:** Phase 1 — IT Foundations  
