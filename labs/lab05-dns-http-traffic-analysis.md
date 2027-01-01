@@ -19,7 +19,7 @@
    * Launched a local HTTP listener using `python3 -m http.server 8000`.
    * Sent an HTTP `GET` request containing a query parameter and custom header:
      ```bash
-     curl -i -H "X-Lab-User: Analyst" "[http://127.0.0.1:8000/?user=admin](http://127.0.0.1:8000/?user=admin)"
+    curl -i -H "X-Lab-User: Analyst" "http://127.0.0.1:8000/?user=admin"
      ```
 
 4. **TCP Stream Reconstruction:**
